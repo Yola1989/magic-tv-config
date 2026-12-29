@@ -1,0 +1,7 @@
+{
+  "primary_host": "http://veltro.monster:8080",
+  "backup_hosts": [
+    "http://veloco.shop:8080",
+    "http://gendital.site:8080"
+  ]
+}
