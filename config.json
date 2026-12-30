@@ -1,7 +1,23 @@
 {
-  "primary_host": "http://veltro.monster:8080",
-  "backup_hosts": [
-    "http://veloco.shop:8080",
-    "http://gendital.site:8080"
+  "servers": [
+    {
+      "name": "Legend OTT",
+      "primary_host": "http://veltro.monster:8080",
+      "backup_hosts": [
+        "http://veloco.shop:8080",
+        "http://gendital.site:8080",
+        "http://legendital.site:8080"
+      ]
+    },
+    {
+      "name": "Tiger OTT",
+      "primary_host": "http://kenvixpro.online:8080",
+      "backup_hosts": [
+        "http://arb4u.site:8080",
+        "http://khuktal.store:8080",
+        "http://khalidripon.online:8080",
+        "http://mykite.site:8080"
+      ]
+    }
   ]
 }
